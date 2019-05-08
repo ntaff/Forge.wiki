@@ -11,10 +11,10 @@ Pour la création de ce site, nous avons utilisées les technologies suivantes :
 
 2. Backend :
    - `MongoDB` SGBD NoSQL permettant de manipuler les données.
-   - `Zend PHP` Framework PHP.
+   - `Node JS` Framework Backend Javascript.
 
 3. Maps :
    - `Google Maps API` API permettant d'intégrer des carte Google Maps.
 
 4. Graphiques et statistiques :
-   - `D3JS` 
+   - `Highcharts` 
