@@ -5,8 +5,7 @@ Forge est un site web permettant de visualiser, statistiquer et modifier des don
 Le site contient les pages suivantes
 
 1. `index.html`: Page d'accueil.
-2. `carte.html`: Page permettant de visualiser et modifier les données géolocalisées.
-3. `stats.html`: page permettant de statistiquer sur les données.
+2. `engine.html`: Page principale permettant de visualiser et modifier les données géolocalisées et statistiquer sur les données.
 
 
 
